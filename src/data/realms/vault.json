@@ -19,10 +19,10 @@
           "subArea": "Vault Rest",
           "name": "Vault WL 1",
           "coords": [
-            1545,
-            2795
+            1591,
+            3000
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Upon entering the Vault of Knowledge, go up the stairs and up the ladder to the left. The Child of Light located at the top.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -32,10 +32,10 @@
           "subArea": "Lower Vault",
           "name": "Vault WL 2",
           "coords": [
-            1445,
-            1595
+            1437,
+            1681
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Look up to find a gazebo on a floating platform. The Child of Light is on the roof. Utilize the orange star dust to recharge the cape energy if needed.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -45,10 +45,10 @@
           "subArea": "Upper Vault",
           "name": "Vault WL 3",
           "coords": [
-            925,
-            1345
+            886,
+            1404
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Use the lift to the next floor with cosmic mantas flying around. Find the Child of Light in a round building with a stone roof floating high up on a platform. Use smaller platforms and steps to reach.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -58,10 +58,10 @@
           "subArea": "Upper Vault",
           "name": "Vault WL 4",
           "coords": [
-            615,
-            1005
+            636,
+            1059
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "It's positioned on the highest platform accessible on the Upper Vault, directly above the bones which correspond to the Memory Call Spirit. The platform is left over from the Season of Lightseekers. This Child of Light was added in Patch 0.9.2.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -71,10 +71,10 @@
           "subArea": "Upper Vault",
           "name": "Vault WL 5",
           "coords": [
-            610,
-            610
+            775,
+            702
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Light all the lanterns the Spirit Mantas carry to activate the elevator. The elevator will stop next to a skeleton where the Child of Light is hidden behind one of its bones.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -84,10 +84,10 @@
           "subArea": "Temple of the Vault",
           "name": "Vault WL 6",
           "coords": [
-            975,
-            335
+            842,
+            312
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Ride a Spirit Manta to reach the summit. The Child of Light stands between the stairs to the shrine at the very top.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -97,10 +97,10 @@
           "subArea": "Vault Archive",
           "name": "Vault WL 7",
           "coords": [
-            2210,
-            2375
+            2159,
+            2528
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "After descending through two holes into an area filled with crabs, take a left at the first fork. The Child of Light is standing hidden behind two large jars.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -110,10 +110,10 @@
           "subArea": "Vault Archive",
           "name": "Vault WL 8",
           "coords": [
-            2360,
-            2675
+            2257,
+            2676
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Continue towards the right in the above mentioned fork. In the room with a large ladder, there is a hole in the ceiling. Upon ascending through this hole, the Child of Light can be found standing on a ledge.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -123,10 +123,10 @@
           "subArea": "Starlight Desert",
           "name": "Vault WL 9",
           "coords": [
-            835,
-            2785
+            894,
+            2774
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "On top of the giant jar to the right of the tunnel entrance towards the peak of Eye of Eden.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -136,10 +136,10 @@
           "subArea": "Starlight Desert",
           "name": "Vault WL 10",
           "coords": [
-            285,
-            2600
+            308,
+            2594
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "On top of the giant lamp tower directly across from Vault WL 9 on the giant jar.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -149,10 +149,10 @@
           "subArea": "Starlight Desert",
           "name": "Vault WL 11",
           "coords": [
-            415,
-            2345
+            442,
+            2334
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Inside the lower chamber of the king's floating island throne.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -162,10 +162,10 @@
           "subArea": "First Floor Vault",
           "name": "Praying Acolyte",
           "coords": [
-            1875,
-            2715
+            1984,
+            2505
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Praying Acolyte can be found on the First Floor of Vault, to the right of the lantern-powered elevator and behind the four-player door that requires the Telekinesis Expression to open. This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit. As their memory unfolds, the Praying Acolyte tends to various graves in the area, praying at some tombstones and placing candles at others.",
           "emote": "Praying Acolyte",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Praying_Acolyte"
@@ -176,10 +176,10 @@
           "subArea": "Second Floor Vault",
           "name": "Levitating Adept",
           "coords": [
-            1385,
-            1980
+            1446,
+            2005
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Levitating Adept can be found on the Second Floor of Vault, behind the four-player door that must be lifted, hiding behind a column in the back left corner of the room. This Spirit is a standard memory quest with 3 memory fragments and an unlimited overall time limit. As their memory unfolds, the Levitating Adept guides two Spirits around the room, pointing to the various lanterns on the floor-to-ceiling shelves.",
           "emote": "Levitating Adept",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Levitating_Adept"
@@ -190,10 +190,10 @@
           "subArea": "First Floor Vault",
           "name": "Thoughtful Director",
           "coords": [
-            1985,
-            3190
+            1850,
+            2713
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Thoughtful Director can be found on the First Floor of the Vault of Knowledge, behind the four-player door to the right of the elevator. This Spirit has a carry spirit memory with 7 memory fragments and a 10-minute overall time limit. In order to open the door on the Vault's First Floor, players will first need to unlock the Telekinesis Expression from the Levitating Adept.",
           "emote": "Thoughtful Director",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Thoughtful_Director",
@@ -205,10 +205,10 @@
           "subArea": "Vault Archive",
           "name": "Wise Grandparent",
           "coords": [
-            2270,
-            2535
+            2070,
+            3182
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Wise Grandparent can be found on a square platform at the start of the Vault Archive in Vault of Knowledge, in the large room before the maze. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. Deep Calling is recommended to stunt the many Dark Crabs inhabiting the hallways of the Archives, to prevent them from attacking the player during the memory.",
           "emote": "Wise Grandparent",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Wise_Grandparent",
@@ -220,10 +220,10 @@
           "subArea": "Starlight Desert",
           "name": "Beckoning Ruler",
           "coords": [
-            550,
-            2145
+            498,
+            2206
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Beckoning Ruler can be found towards the back of Starlight Desert, left of the throne on the floating Crown Island between the Rose Garden and the giant pile of books. This Spirit has a standard memory with 6 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Beckoning Ruler can be seen attempting to boss around some Birds which have gathered in different spots on their Crown Island.",
           "emote": "Beckoning Ruler",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Beckoning_Ruler",
@@ -235,10 +235,10 @@
           "subArea": "Starlight Desert",
           "name": "Gloating Narcissist",
           "coords": [
-            555,
-            2970
+            618,
+            2996
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Gloating Narcissist can be found behind the right statue on the Starlight Desert's amphitheater, behind the entrance from Vault of Knowledge. This Spirit has a standard memory with 7 memory fragments and a 10-minute time limit. As their memory unfolds, the Gloating Narcissist can be seen enthusiastically performing for an empty amphitheater.",
           "emote": "Gloating Narcissist",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Gloating_Narcissist",
@@ -250,10 +250,10 @@
           "subArea": "Starlight Desert",
           "name": "Stretching Lamplighter",
           "coords": [
-            220,
-            2795
+            304,
+            2748
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Stretching Lamplighter can be found in the Starlight Desert, in the left front hole of a giant lamp tower hidden in the clouds, towards the left side of the area. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Stretching Lamplighter can be seen stretching before running about the lamp with a long, blue pole in hand, repeatedly turning the light on and off.",
           "emote": "Stretching Lamplighter",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Stretching_Lamplighter",
@@ -265,10 +265,10 @@
           "subArea": "Starlight Desert",
           "name": "Slouching Soldier",
           "coords": [
-            320,
-            2305
+            914,
+            2906
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Slouching Soldier can be found to the player's immediate right in the Starlight Desert's giant jar, that is found to the right of the entrance from the Vault of Knowledge. This Spirit has a carry spirit memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Slouching Soldier recalls several events in their life that lead them to drink dark water in a jar to cope.",
           "emote": "Slouching Soldier",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Slouching_Soldier",
@@ -280,10 +280,10 @@
           "subArea": "Starlight Desert",
           "name": "Sneezing Geographer",
           "coords": [
-            775,
-            1995
+            792,
+            2094
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Sneezing Geographer can be found in the Starlight Desert, on top of the giant pile of books floating in the clouds at the far end of the area, relative to the Vault of Knowledge's entrance. This Spirit has a carry spirit memory with 6 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Sneezing Geographer can be seen studying illustrations of the stars, clouds, and the mountain on which the Eye of Eden rests.",
           "emote": "Sneezing Geographer",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Sneezing_Geographer",
@@ -295,10 +295,10 @@
           "subArea": "Starlight Desert",
           "name": "Star Collector",
           "coords": [
-            985,
-            2790
+            394,
+            2418
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Star Collector can be found on the broken boat in the Jellyfish Cove sub-area within Starlight Desert, accessed through a cloud tunnel to the left of the Garden of Roses. This Spirit has a collection memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Star Collector can be seen dashing between the two split halves of the broken boat as stars twinkle merrily in the night sky.",
           "emote": "Star Collector",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Star_Collector",
@@ -310,10 +310,10 @@
           "subArea": "Fractured Lantern Storage",
           "name": "Lightmending Champion",
           "coords": [
-            1440,
-            2385
+            869,
+            274
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Lightmending Champion is a Seasonal Spirit from the Season of Lightmending who offers the Lightmending Champion. The Lightmending Champion was found in the Fractured Lantern Storage in Vault of Knowledge.",
           "emote": "Lightmending Champion",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Lightmending_Champion",
@@ -325,10 +325,10 @@
           "subArea": "Fractured Lantern Storage",
           "name": "Lightmending Light Catcher",
           "coords": [
-            1475,
-            2385
+            1256,
+            1370
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Lightmending Light Catcher is a Seasonal Spirit from the Season of Lightmending who offers the Lightmending Light Catcher. The Lightmending Light Catcher was found in the Fractured Lantern Storage in Vault of Knowledge.",
           "emote": "Lightmending Light Catcher",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Lightmending_Light_Catcher",
@@ -340,10 +340,10 @@
           "subArea": "Fractured Lantern Storage",
           "name": "Lightmending Light Scholar",
           "coords": [
-            1440,
-            2420
+            1451,
+            1682
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Lightmending Light Scholar is a Seasonal Spirit from the Season of Lightmending who offers the Lightmending Light Scholar. The Lightmending Light Scholar was found in the Fractured Lantern Storage in Vault of Knowledge.",
           "emote": "Lightmending Light Scholar",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Lightmending_Light_Scholar",
@@ -355,10 +355,10 @@
           "subArea": "Fractured Lantern Storage",
           "name": "Lightmending Pioneer",
           "coords": [
-            1475,
-            2420
+            1521,
+            2545
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Lightmending Pioneer is a Seasonal Spirit from the Season of Lightmending who offers the Lightmending Pioneer Expression. The Lightmending Pioneer was found in the Fractured Lantern Storage in Vault of Knowledge.",
           "emote": "Lightmending Pioneer",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Lightmending_Pioneer",
@@ -370,10 +370,10 @@
           "subArea": "Third Floor Vault",
           "name": "Polite Scholar",
           "coords": [
-            1855,
-            1795
+            1841,
+            1738
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Polite Scholar can be found at the far left of the floating stone platforms on the Third Floor of Vault, opposite of the gazebo structure. This Spirit is a standard memory quest with 4 memory fragments and an unlimited overall time limit. As their memory unfolds, the Polite Scholar traverses the floating platforms towards a gazebo, poised and elegant as they walk.",
           "emote": "Polite Scholar",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Polite_Scholar"
@@ -384,10 +384,10 @@
           "subArea": "Fourth Floor Vault",
           "name": "Memory Whisperer",
           "coords": [
-            1270,
-            1280
+            550,
+            1354
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Memory Whisperer can be found on a floating island on the Fourth Floor of Vault, at the small Manta skeleton surrounded by Red Candles. This Spirit does not have a conventional memory quest; there is no kneeling figure that needs to be lit up. Instead, the Spirit is triggered once the circle of Red Candles are lit.",
           "emote": "Memory Whisperer",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Memory_Whisperer"
@@ -398,10 +398,10 @@
           "subArea": "Fourth Floor Vault",
           "name": "Meditating Monastic",
           "coords": [
-            935,
-            985
+            1290,
+            1286
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Meditating Monastic can be found on a floating island connected to another by spiraling stepping stones on the Fourth Floor of Vault, at the statue surrounded by White Candles. The Spirit is only visible after using the Praying Acolyte Expression from Praying Acolyte by the statue until it is fully lit up white, after lighting the White Candles that surround it. This Spirit is a standard memory quest with 3 memory fragments and an unlimited overall time limit.",
           "emote": "Meditating Monastic",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Meditating_Monastic"
@@ -412,10 +412,10 @@
           "subArea": "Fourth Floor Vault",
           "name": "Greeting Shaman",
           "coords": [
-            315,
-            1365
+            936,
+            1036
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Greeting Shaman can be found on the Fourth Floor of the Vault of Knowledge, at the top of a set of nine moving platforms in front of the Hidden Forest Constellation. This Spirit has a standard memory with 5 memory fragments and an unlimited overall time limit. This Spirit memory can be challenging to complete, as it involves navigating between moving platforms to collect each memory fragment.",
           "emote": "Greeting Shaman",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Greeting_Shaman",
@@ -427,10 +427,10 @@
           "subArea": "Fourth Floor Vault",
           "name": "Shushing Light Scholar",
           "coords": [
-            535,
-            1410
+            445,
+            1313
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Shushing Light Scholar can be found on the Fourth Floor in Vault of Knowledge, on a floating platform to the left of the Isle of Dawn Constellation. This Spirit has a carry spirit memory with 10 memory fragments and a 15-minute overall time limit. In order to complete this Spirit Memory, players will have to carry the light up to the top of a series of platforms, which can pose to be difficult, as there is a high risk the light will fall down between a gap.",
           "emote": "Shushing Light Scholar",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Shushing_Light_Scholar",
@@ -492,10 +492,10 @@
           "subArea": "Repository of Refuge",
           "name": "Vault WL 12",
           "coords": [
-            750,
-            960
+            1379,
+            2341
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Fly above the wall where the Spirit of the Pleading Child rests and descend to the lit floor below, or enter the hole in the wall behind Remembrance Guide and once outside, fly to the ledge on the left. The Child of Light will be standing behind bars inside the wall and it can be accessed both from the outside or by entering a hole in the wall above the bars.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -505,10 +505,10 @@
           "subArea": "Repository of Refuge",
           "name": "Bereft Veteran",
           "coords": [
-            1590,
-            775
+            1110,
+            2536
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Bereft Veteran can be found in the Repository of Refuge in an opening in the wall, on the player's left when entering the area. This Spirit has a standard memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Bereft Veteran can be seen as their younger self, standing on a ladder and hanging Chimes on the front porch of their home while their little child watches from below.",
           "emote": "Bereft Veteran",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Bereft_Veteran",
@@ -520,10 +520,10 @@
           "subArea": "Repository of Refuge",
           "name": "Tiptoeing Tea-Brewer",
           "coords": [
-            595,
-            815
+            1109,
+            2498
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Tiptoeing Tea-Brewer can be found in the Repository of Refuge, in an opening in the wall of the balcony high up on the player's left when entering the area. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Tiptoeing Tea-Brewer can be seen standing beside a bed where another Spirit, presumably their loved one, lies in sickness.",
           "emote": "Tiptoeing Tea-Brewer",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Tiptoeing_Tea-Brewer",
@@ -535,10 +535,10 @@
           "subArea": "Repository of Refuge",
           "name": "Pleading Child",
           "coords": [
-            910,
-            1455
+            1427,
+            2367
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Pleading Child is found in the Repository of Refuge, on the player's right upon entering, at the very top of the area on the perimeter after flying through the opening in the ceiling. This Spirit has a standard memory with 5 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Pleading Child goes out to play with another taller Spirit, presuembly their friend or guardian, which carries a square-shaped portable table on their back.",
           "emote": "Pleading Child",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Pleading_Child",
@@ -550,10 +550,10 @@
           "subArea": "Repository of Refuge",
           "name": "Wounded Warrior",
           "coords": [
-            1320,
-            1515
+            1525,
+            2473
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Wounded Warrior can be found in an opening in the wall behind the Remembrance Guide. This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Wounded Warrior can be seen at the war with another soldier.",
           "emote": "Wounded Warrior",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Wounded_Warrior",
@@ -589,10 +589,10 @@
           "subArea": "Crescent Oasis",
           "name": "Vault WL 13",
           "coords": [
-            935,
-            1545
+            962,
+            1579
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Located behind the rock shelf with the Mural depicting the Season's story, near the Crescent Lake.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -602,10 +602,10 @@
           "subArea": "Crescent Oasis",
           "name": "Vault WL 14",
           "coords": [
-            1705,
-            800
+            1711,
+            858
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Located within the village and on top of the Feudal Lord's Royal Palace, behind its spiked peak.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -615,10 +615,10 @@
           "subArea": "Crescent Oasis",
           "name": "Vault WL 15",
           "coords": [
-            605,
-            1025
+            612,
+            1081
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Located under the golden tree in the Hidden Glade, accessed through a tunnel in the clouds near where Vault WL 13 is found. Note that players must complete the 5th Quest to unlock access to this Child of Light.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -628,10 +628,10 @@
           "subArea": "Crescent Oasis",
           "name": "Herb Gatherer",
           "coords": [
-            780,
-            1595
+            1663,
+            1335
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Herb Gatherer can be found within the village in the Crescent Oasis, in front of the bridge that spans across the river outside of the Royal Palace. This Spirit has a standard memory with 7 memory fragments and a 10-minute overall time limit. As their memory unfolds, the Herb Gatherer can be seen kneeling on a blanket that displays various herbs, selling their wares to the residents of the village.",
           "emote": "Herb Gatherer",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Herb_Gatherer",
@@ -643,10 +643,10 @@
           "subArea": "Crescent Oasis",
           "name": "Hunter",
           "coords": [
-            1695,
-            1375
+            829,
+            1617
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Hunter can be found in the Crescent Oasis, on top of the stone ledge that features a Mural near the pool of water. This Spirit has a standard memory with 5 memory fragments and a 10-minute overall time limit. As their memory unfolds, the Hunter spots a pair of Mantas flying nearby and begins to hunt them, carefully sneaking closer with a net in hand.",
           "emote": "Hunter",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Hunter",
@@ -658,10 +658,10 @@
           "subArea": "Crescent Oasis",
           "name": "Feudal Lord",
           "coords": [
-            1555,
-            975
+            1564,
+            1116
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Feudal Lord can be found in the Crescent Oasis, to the left of the doorway of the Royal Palace in the village. This Spirit has a standard memory with 6 memory fragments and a 10-minute overall time limit. As their memory unfolds, the Feudal Lord can be seen standing arm-in-arm with the Princess at the entrance of the Royal Palace, ready to deliver an announcement in front of a crowd of gathered Spirits.",
           "emote": "Feudal Lord",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Feudal_Lord",
@@ -673,10 +673,10 @@
           "subArea": "Crescent Oasis",
           "name": "Princess",
           "coords": [
-            1775,
-            935
+            1773,
+            2608
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Princess can be found in the Crescent Oasis, in the round chamber hidden behind the throne room in the Royal Palace. This Spirit has a standard memory with 8 memory fragments and a 10-minute overall time limit. As their memory unfolds, the Princess can be seen lounging on a mat at the center of the chamber while Mantas and Birds fly overhead.",
           "emote": "Princess",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Princess",
@@ -712,10 +712,10 @@
           "subArea": "Moominvalley",
           "name": "Vault WL 16",
           "coords": [
-            415,
-            2170
+            401,
+            2269
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Located inside the distant gazebo, beyond the series of platforms behind the central forested area. Note that players must complete the final Quest to unlock access to this Child of Light.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Vault_of_Knowledge"
         },
@@ -725,10 +725,10 @@
           "subArea": "Moominvalley Glade",
           "name": "Comfort of Kindness",
           "coords": [
-            1065,
-            1175
+            741,
+            3142
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Comfort of Kindness is a Seasonal Shop from the Season of Moomin. The Comfort of Kindness is found on a grassy mound to the right in Moominvalley Glade. Unlike typical Seasonal Spirits, there is no need to first relive a Spirit memory to access this Shop and it does not offer an Expression.",
           "emote": "Comfort of Kindness",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Comfort_of_Kindness",
@@ -740,10 +740,10 @@
           "subArea": "Moominvalley Glade",
           "name": "Sense of Self",
           "coords": [
-            760,
-            1215
+            750,
+            3168
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Sense of Self is a Seasonal Shop from the Season of Moomin. The Sense of Self is found on a grassy mound to the right in Moominvalley Glade. Unlike typical Seasonal Spirits, there is no need to first relive a Spirit memory to access this Shop and it does not offer an Expression.",
           "emote": "Sense of Self",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Sense_of_Self",
@@ -755,10 +755,10 @@
           "subArea": "Moominvalley Glade",
           "name": "Spirit of Adventure",
           "coords": [
-            1135,
-            1795
+            741,
+            3206
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Spirit of Adventure is a Seasonal Shop from the Season of Moomin. The Spirit of Adventure is found on a grassy mound to the right in Moominvalley Glade. Unlike typical Seasonal Spirits, there is no need to first relive a Spirit memory to access this Shop and it does not offer an Expression.",
           "emote": "Spirit of Adventure",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Spirit_of_Adventure",
@@ -770,10 +770,10 @@
           "subArea": "Moominvalley Glade",
           "name": "Inspiration of Inclusion",
           "coords": [
-            1955,
-            2245
+            724,
+            3225
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "The Inspiration of Inclusion is a Seasonal Shop from the Season of Moomin. The Inspiration of Inclusion is found on a grassy mound to the right in Moominvalley Glade. Unlike typical Seasonal Spirits, there is no need to first relive a Spirit memory to access this Shop and it does not offer an Expression.",
           "emote": "Inspiration of Inclusion",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Inspiration_of_Inclusion",

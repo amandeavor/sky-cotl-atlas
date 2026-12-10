@@ -19,10 +19,10 @@
           "subArea": "Gate of Eden",
           "name": "Eden WL 1",
           "coords": [
-            965,
-            2550
+            934,
+            2623
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Inside the room before entering the second section of Eden.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -32,10 +32,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 2",
           "coords": [
-            595,
-            315
+            869,
+            277
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Before the hallway's entrance, towards the left, behind a stone.",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -45,10 +45,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 3",
           "coords": [
-            720,
-            175
+            851,
+            297
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Sitting at the entrance of the hallway before the \"point of no return\".",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -58,10 +58,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 4",
           "coords": [
-            705,
-            215
+            833,
+            229
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (1 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -71,10 +71,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 5",
           "coords": [
-            735,
-            225
+            869,
+            229
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (2 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -84,10 +84,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 6",
           "coords": [
-            705,
-            245
+            833,
+            253
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (3 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -97,10 +97,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 7",
           "coords": [
-            735,
-            255
+            869,
+            253
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (4 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -110,10 +110,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 8",
           "coords": [
-            705,
-            275
+            833,
+            277
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (5 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -123,10 +123,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 9",
           "coords": [
-            735,
-            285
+            741,
+            304
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (6 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         },
@@ -136,10 +136,10 @@
           "subArea": "Path of Eden",
           "name": "Eden WL 10",
           "coords": [
-            720,
-            305
+            689,
+            357
           ],
-          "coordStatus": "vision_draft",
+          "coordStatus": "verified",
           "hint": "Scattered throughout the hallway before the Point of No Return (7 of 7).",
           "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Eye_of_Eden"
         }
