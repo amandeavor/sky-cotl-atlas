@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #09090b;
+    color: #f4f4f5;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Leaflet Dark OLED overrides */
+.leaflet-container {
+  background: #09090b !important;
+  font-family: 'Inter', sans-serif !important;
+  outline: none;
+}
+
+.leaflet-control-attribution {
+  display: none !important;
+}
+
+/* Custom marker container reset */
+.sky-pin-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+@keyframes sky-draft-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.45;
+  }
+}
+
+.sky-draft-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sky-draft-pulse 1.6s ease-in-out infinite;
+}
+
+/* Subtle custom scrollbars for Swiss-grid HUD panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}

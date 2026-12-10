@@ -1,0 +1,518 @@
+{
+  "id": "valley",
+  "name": "Valley of Triumph",
+  "order": 4,
+  "defaultMapId": "valley_main",
+  "maps": [
+    {
+      "id": "valley_main",
+      "label": "Valley of Triumph",
+      "imagePath": "/maps/valley_main.webp",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "pins": [
+        {
+          "id": "valley_wl_01",
+          "type": "winged_light",
+          "subArea": "Valley Rest",
+          "name": "Valley WL 1",
+          "coords": [
+            455,
+            2970
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "As soon as the slide starts, aim for the roofed area on the left. The Child of Light is standing in the tunnel. Unlike Children of Light in other realms, this one will be collected automatically by sliding through or near it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_02",
+          "type": "winged_light",
+          "subArea": "Frozen Lake",
+          "name": "Valley WL 2",
+          "coords": [
+            570,
+            2060
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is standing on the platform in the middle of the Frozen Lake.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_03",
+          "type": "winged_light",
+          "subArea": "Frozen Lake",
+          "name": "Valley WL 3",
+          "coords": [
+            645,
+            2085
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Slide into one of the frozen-over holes in the ice to get beneath the rink. The Child of Light is standing on a hill by a sunken boat, near where the light shines in from above.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_04",
+          "type": "winged_light",
+          "subArea": "Lower Valley Track",
+          "name": "Valley WL 4",
+          "coords": [
+            1080,
+            1855
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is located near the end of the first section of the track, standing in the center on a snowy ramp. Like the Child of Light during the slide from the Valley Rest, it is auto-collected by sliding through or near it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_05",
+          "type": "winged_light",
+          "subArea": "The Citadel",
+          "name": "Valley WL 5",
+          "coords": [
+            725,
+            920
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Fly to the highest tower on the left, behind the golden rings. The Child of Light is standing in the leftmost tower.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_06",
+          "type": "winged_light",
+          "subArea": "The Citadel",
+          "name": "Valley WL 6",
+          "coords": [
+            1100,
+            1110
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "From Valley WL 5's location, cross the bridge to the other high tower on the right. Jump out of the window facing away from the golden rings and descend. on the wall of the tower there are four alcoves, and the Child of Light is standing in the lowest one. This Child of light is auto-collected upon contact.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_07",
+          "type": "winged_light",
+          "subArea": "Upper Valley Track",
+          "name": "Valley WL 7",
+          "coords": [
+            780,
+            560
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Behind the bridge past the cloud tunnel, fly through the right hand gallery of the building to automatically pick up the Child of Light.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_08",
+          "type": "winged_light",
+          "subArea": "Upper Valley Track",
+          "name": "Valley WL 8",
+          "coords": [
+            1015,
+            675
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Later on in the track there is an area obscured by floating rocks and debris. Keep to the right, the Child of Light is standing on top of a golden spire on a floating temple.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_09",
+          "type": "winged_light",
+          "subArea": "The Coliseum",
+          "name": "Valley WL 9",
+          "coords": [
+            1635,
+            1340
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Just before entering the Coliseum, the Child of Light is standing in the middle of the path. This Child of Light is auto-collected on contact.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_10",
+          "type": "winged_light",
+          "subArea": "The Coliseum",
+          "name": "Valley WL 10",
+          "coords": [
+            1685,
+            945
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "In the Coliseum, fly to the top of the big golden statue's shoulder on the left side of the Temple entrance.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_11",
+          "type": "winged_light",
+          "subArea": "The Coliseum",
+          "name": "Valley WL 11",
+          "coords": [
+            1700,
+            625
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Inside the Coliseum Temple, there are two entrances to the Coliseum Maze on the left wall. The upper entrance will lead to a large room where the Child of Light is found standing at the base of a ladder on the left side.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_12",
+          "type": "winged_light",
+          "subArea": "Village of Dreams",
+          "name": "Valley WL 12",
+          "coords": [
+            1710,
+            2600
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "When sliding down the entrance to the village via the Valley Rest, a large mountain can be seen ahead. Around the middle of the mountain, there is a Child of Light in a small cave.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_13",
+          "type": "winged_light",
+          "subArea": "Village of Dreams",
+          "name": "Valley WL 13",
+          "coords": [
+            1805,
+            2665
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is in a small opening in the mountain near the village where the Bearhug Hermit's spirit quest travels. Look up the ski slope toward Valley WL 14. To the left of the main slope, head up the staircase in the rock, then fly to the left. The Child of Light is in a small cave.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_14",
+          "type": "winged_light",
+          "subArea": "Village of Dreams",
+          "name": "Valley WL 14",
+          "coords": [
+            1965,
+            2230
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "By going up the ski slopes that are closer to the Hermit's Valley, there is a Child of Light standing on the very top of a building.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_15",
+          "type": "winged_light",
+          "subArea": "Hermit Valley",
+          "name": "Valley WL 15",
+          "coords": [
+            1595,
+            1890
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is located behind the Hermit's cave, on a window sill.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_16",
+          "type": "winged_light",
+          "subArea": "Hermit Valley",
+          "name": "Valley WL 16",
+          "coords": [
+            1980,
+            1805
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Turn around and return to where you docked the ski lift ride. Looking down into the Valley, fly alongside the mountain on the right. The Child of Light is inside a cave in the side of the mountain.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_wl_17",
+          "type": "winged_light",
+          "subArea": "Village Theater",
+          "name": "Valley WL 17",
+          "coords": [
+            1530,
+            3030
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is in a cave beside the stage in the back area, hidden by some stacked boxes.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Valley_of_Triumph"
+        },
+        {
+          "id": "valley_sp_frantic_stagehand",
+          "type": "seasonal_spirit",
+          "subArea": "Village Theater",
+          "name": "Frantic Stagehand",
+          "coords": [
+            1445,
+            2970
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Frantic Stagehand can be found in the Village Theater, on the player's left when entering from Village of Dreams, between two buildings that face the Theater's stage. This Spirit has a standard memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Frantic Stagehand can be seen carrying a large pile of props over to the Village Theater's stage.",
+          "emote": "Frantic Stagehand",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Frantic_Stagehand",
+          "season": "Performance"
+        },
+        {
+          "id": "valley_sp_forgetful_storyteller",
+          "type": "seasonal_spirit",
+          "subArea": "Village Theater",
+          "name": "Forgetful Storyteller",
+          "coords": [
+            1650,
+            2965
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Forgetful Storyteller can be found in the Village Theater, on the ledge just above the right entrance to the backstage area if facing the stage from within the audience. This Spirit has a standard memory with 10 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Forgetful Storyteller can be seen meeting with the Modest Dancer on a nearby bench.",
+          "emote": "Forgetful Storyteller",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Forgetful_Storyteller",
+          "season": "Performance"
+        },
+        {
+          "id": "valley_sp_mellow_musician",
+          "type": "seasonal_spirit",
+          "subArea": "Village Theater",
+          "name": "Mellow Musician",
+          "coords": [
+            1495,
+            2930
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Mellow Musician can be found left of the main entrance to the Village Theater, at the top of some steps between two buildings. This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Mellow Musician and the Frantic Stagehand can be seen carrying a stack of props over towards the Theater.",
+          "emote": "Mellow Musician",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Mellow_Musician",
+          "season": "Performance"
+        },
+        {
+          "id": "valley_sp_modest_dancer",
+          "type": "seasonal_spirit",
+          "subArea": "Village Theater",
+          "name": "Modest Dancer",
+          "coords": [
+            1615,
+            3055
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Modest Dancer can be found in the Village Theater, behind the second building from the player's immediate right when entering from Village of Dreams. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Modest Dancer can be seen sneaking behind a row of buildings towards a small clearing.",
+          "emote": "Modest Dancer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Modest_Dancer",
+          "season": "Performance"
+        },
+        {
+          "id": "valley_sp_confident_sightseer",
+          "type": "regular_spirit",
+          "subArea": "Frozen Lake",
+          "name": "Confident Sightseer",
+          "coords": [
+            880,
+            2030
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Confident Sightseer can be found on a ledge high above the Frozen Lake, directly to the right of the entrance from the Valley Gateway. This Spirit is a standard memory quest with 4 memory fragments and an unlimited overall time limit. Players with few Winged Lights can approach this ledge directly from the slide into the Frozen Lake - simply slow down to walk for the last section and use the thin ledge to the right of the slide's end.",
+          "emote": "Confident Sightseer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Confident_Sightseer"
+        },
+        {
+          "id": "valley_sp_leaping_dancer",
+          "type": "seasonal_spirit",
+          "subArea": "Frozen Lake",
+          "name": "Leaping Dancer",
+          "coords": [
+            865,
+            1850
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Leaping Dancer can be found in the small room behind the two-player door in the Valley of Triumph's Frozen Lake. This door is at the bottom of a slope, to the right of the tunnel with the Troupe Juggler. This Spirit has a collection memory with 21 memory fragments and a 1 minute and 50 seconds overall time limit.",
+          "emote": "Leaping Dancer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Leaping_Dancer",
+          "season": "Gratitude"
+        },
+        {
+          "id": "valley_sp_twirling_champion",
+          "type": "seasonal_spirit",
+          "subArea": "Frozen Lake",
+          "name": "Twirling Champion",
+          "coords": [
+            310,
+            2110
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Twirling Champion can be found on the left side of the Valley of Triumph's Frozen Lake, near the rock wall that surrounds the area. This Spirit has a standard memory with 6 memory fragments and a 6-minute overall time limit. As their memory unfolds, the Twirling Champion can be seen performing a series of complicated leaps and twirls all around the lake, repeatedly launching themself several feet into the air.",
+          "emote": "Twirling Champion",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Twirling_Champion",
+          "season": "Lightseekers"
+        },
+        {
+          "id": "valley_sp_troupe_juggler",
+          "type": "seasonal_spirit",
+          "subArea": "Frozen Lake",
+          "name": "Troupe Juggler",
+          "coords": [
+            775,
+            1825
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Troupe Juggler can be found within an open tunnel next to a two-player door, on the right-hand side of the Frozen Lake in Valley of Triumph. This Spirit has a standard memory with 4 memory fragments and an unlimited overall time limit. As their memory unfolds, the Troupe Juggler can be seen leisurely strolling all the way down to the end of the tunnel.",
+          "emote": "Troupe Juggler",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Troupe_Juggler",
+          "season": "Rhythm"
+        },
+        {
+          "id": "valley_sp_handstanding_thrillseeker",
+          "type": "regular_spirit",
+          "subArea": "Citadel",
+          "name": "Handstanding Thrillseeker",
+          "coords": [
+            670,
+            1295
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Handstanding Thrillseeker can be found in the Citadel, behind a parapet on a bridge near the arched entrance. This Spirit is a standard memory quest with 6 memory fragments and an unlimited overall time limit. As their memory unfolds, the Handstanding Thrillseeker and another Spirit race each other along the main Citadel structure, dashing skillfully up several stairs and across parapets.",
+          "emote": "Handstanding Thrillseeker",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Handstanding_Thrillseeker"
+        },
+        {
+          "id": "valley_sp_manta_whisperer",
+          "type": "regular_spirit",
+          "subArea": "Citadel",
+          "name": "Manta Whisperer",
+          "coords": [
+            985,
+            1175
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Manta Whisperer can be found in the Citadel, on a low platform on the right side of the building. This Spirit is a standard memory quest with 8 memory fragments and a 5-minute overall time limit. As their memory unfolds, the Manta Whisperer reaches out towards the sky as a light fragment, possibly representing a Manta, flies all around the Citadel, weaving through the various structures.",
+          "emote": "Manta Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Manta_Whisperer"
+        },
+        {
+          "id": "valley_sp_backflipping_champion",
+          "type": "regular_spirit",
+          "subArea": "Citadel",
+          "name": "Backflipping Champion",
+          "coords": [
+            310,
+            1190
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Backflipping Champion can be found in the Citadel, in one of the small outer towers to the left of the main structure, beneath an intact roof. This Spirit is a standard memory quest with 10 memory fragments and a 4-minute overall time limit. As their memory unfolds, the Backflipping Champion hops onto a Manta and rides it around the main Citadel structure.",
+          "emote": "Backflipping Champion",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Backflipping_Champion"
+        },
+        {
+          "id": "valley_sp_cheerful_spectator",
+          "type": "regular_spirit",
+          "subArea": "Coliseum",
+          "name": "Cheerful Spectator",
+          "coords": [
+            1680,
+            1150
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Cheerful Spectator can be found in the Coliseum, halfway up the seats and above the entrance from the Races. This Spirit is a standard memory quest with 1 memory fragment and an unlimited overall time limit. As their memory unfolds, the Cheerful Spectator stands on their seat with their arms raised to cheer enthusiastically alongside four other Spirits.",
+          "emote": "Cheerful Spectator",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Cheerful_Spectator"
+        },
+        {
+          "id": "valley_sp_bowing_medalist",
+          "type": "regular_spirit",
+          "subArea": "Coliseum",
+          "name": "Bowing Medalist",
+          "coords": [
+            1920,
+            965
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Bowing Medalist can be found at the very top of the Coliseum stadium seating, to the right of the Temple entrance. This Spirit is a standard memory quest with 8 memory fragments and a 4-minute overall time limit. As their memory unfolds, the Bowing Medalist races down the ramp in between the stadium seats on the very right side of the Coliseum.",
+          "emote": "Bowing Medalist",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Bowing_Medalist"
+        },
+        {
+          "id": "valley_sp_proud_victor",
+          "type": "regular_spirit",
+          "subArea": "Coliseum",
+          "name": "Proud Victor",
+          "coords": [
+            1590,
+            955
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Proud Victor can be found at the top of the Coliseum stadium, to the left of the Temple entrance when facing the Temple from the center podium. This Spirit is a standard memory quest with 5 memory fragments and a 4-minute overall time limit. As their memory unfolds, the Proud Victor slides down the walkway in between sections of seating on the left side of the Coliseum.",
+          "emote": "Proud Victor",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Proud_Victor"
+        },
+        {
+          "id": "valley_sp_sparkler_parent",
+          "type": "seasonal_spirit",
+          "subArea": "Valley Temple",
+          "name": "Sparkler Parent",
+          "coords": [
+            1895,
+            610
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Sparkler Parent is found in the Maze in the Valley Temple, on the player's left as soon as they enter the Temple, blocked by a Spirit Gate that requires the player to have relived at least one Regular Spirit from Golden Wasteland. This Spirit has a carry spirit memory with 10 memory fragments and a 20-minute overall time limit. If the player has not relived at least one Regular Spirit from Golden Wasteland yet, they can also enter through the Maze's exit, which is not blocked by any barrier.",
+          "emote": "Sparkler Parent",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Sparkler_Parent",
+          "season": "Belonging"
+        },
+        {
+          "id": "valley_sp_running_wayfarer",
+          "type": "seasonal_spirit",
+          "subArea": "Coliseum",
+          "name": "Running Wayfarer",
+          "coords": [
+            1740,
+            1110
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Running Wayfarer is a Seasonal Spirit from the Season of AURORA who offers the Running Wayfarer Expression. The Running Wayfarer is found standing on the left side of the Coliseum in Valley of Triumph, by the AURORA Guide. Players can view their memory by completing the first Quest at the Isle of Dawn, right before the entrance of the tunnel in the hill at the very beginning.",
+          "emote": "Running Wayfarer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Running_Wayfarer",
+          "season": "AURORA"
+        },
+        {
+          "id": "valley_sp_mindful_miner",
+          "type": "seasonal_spirit",
+          "subArea": "Coliseum",
+          "name": "Mindful Miner",
+          "coords": [
+            1780,
+            1110
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Mindful Miner is a Seasonal Spirit from the Season of AURORA who offers the Mindful Miner Expression. The Mindful Miner is found standing on the left side of the Coliseum in Valley of Triumph, by the AURORA Guide. Players can view their memories by completing the second Quest at the beginning of the Underground Cavern, next to the Hairtousle Teen Spirit, just before the butterfly jars.",
+          "emote": "Mindful Miner",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Mindful_Miner",
+          "season": "AURORA"
+        },
+        {
+          "id": "valley_sp_warrior_of_love",
+          "type": "seasonal_spirit",
+          "subArea": "Coliseum",
+          "name": "Warrior of Love",
+          "coords": [
+            1740,
+            1150
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Warrior of Love is a Seasonal Spirit from the Season of AURORA who offers the Warrior of Love Expression. The Warrior of Love is found standing on the left side of the Coliseum in Valley of Triumph, by the AURORA Guide. Players can view their memories by completing the third Quest at the beginning of the Citadel in the Valley of Triumph, next to the Manta Whisperer Spirit.",
+          "emote": "Warrior of Love",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Warrior_of_Love",
+          "season": "AURORA"
+        },
+        {
+          "id": "valley_sp_seed_of_hope",
+          "type": "seasonal_spirit",
+          "subArea": "Coliseum",
+          "name": "Seed of Hope",
+          "coords": [
+            1780,
+            1150
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Seed of Hope is a Seasonal Spirit from the Season of AURORA who offers the Seed of Hope Expression. The Seed of Hope is found standing on the left side of the Coliseum in Valley of Triumph, by the AURORA Guide. Players can view their memories by completing the fourth Quest inside the broken temple in the Battlefield of the Golden Wasteland.",
+          "emote": "Seed of Hope",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Seed_of_Hope",
+          "season": "AURORA"
+        }
+      ]
+    }
+  ]
+}

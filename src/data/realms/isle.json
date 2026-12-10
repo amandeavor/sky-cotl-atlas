@@ -1,0 +1,386 @@
+{
+  "id": "isle",
+  "name": "Isle of Dawn",
+  "order": 1,
+  "defaultMapId": "isle_main",
+  "maps": [
+    {
+      "id": "isle_main",
+      "label": "Isle of Dawn",
+      "imagePath": "/maps/isle_main.webp",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "pins": [
+        {
+          "id": "isle_wl_01",
+          "type": "winged_light",
+          "subArea": "Passage Rock",
+          "name": "Isle WL 1",
+          "coords": [
+            1150,
+            1540
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Enter the first cave and walk to the end. Fly or jump down to the stranded boat below where the Child of Light stands on. (Note that first-time players will see this Child of Light at the jump-off point behind the Temple instead. After being collected and lost for the first time, it can be found at the usual location).",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_02",
+          "type": "winged_light",
+          "subArea": "Passage Rock",
+          "name": "Isle WL 2",
+          "coords": [
+            970,
+            1560
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go to the right of the first cave to climb above the mouth of the cave (or fly up the mountain behind from Isle WL 1 spot). Walk across the top of the hill to find the Child of Light at the other end.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_03",
+          "type": "winged_light",
+          "subArea": "Dawn Circle",
+          "name": "Isle WL 3",
+          "coords": [
+            1085,
+            1075
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go straight ahead to the ramp further away, in front of the Temple. The Child of Light is at the top of the ramp. It is required to find at least one Ancestor Spirit from Isle of Dawn to enter the ramp or be able to fly to the top of it (it's less walking if Isle WL 4 is collected before Isle WL 3). See the Isle of Dawn page on information where to find the Spirits or go towards the caves on the left of the ramp to find Pointing Candlemaker at the entrance.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_04",
+          "type": "winged_light",
+          "subArea": "Dawn Circle",
+          "name": "Isle WL 4",
+          "coords": [
+            1750,
+            1375
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go to the very right of the area, behind the big ramp to the right, there is a cave with butterflies above where The Child of Light can be found inside. At least one Ancestor Spirit from Isle of Dawn needs to be found in order to enter the cave.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_10",
+          "type": "winged_light",
+          "subArea": "Dawn Circle",
+          "name": "Isle WL 10",
+          "coords": [
+            575,
+            1545
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Towards the left, behind the big cave at the beginning, behind the Migration Camp.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_05",
+          "type": "winged_light",
+          "subArea": "Dawn Overlook",
+          "name": "Isle WL 5",
+          "coords": [
+            1860,
+            745
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Use the cloud tunnel on the right side of the Temple to reach the mountain structure. There is a two player door blocking the main entrance to the cave, either open the door and process to fly up the locked gate door that can be open by light up 2 lanterns nearby in the middle, or fly up to the upper level outside (fly near the clouds to recharge cape energy), and reach the Child of Light through the tunnel. It's in a little cave offshoot on the right. (To the right of the gated hole).",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_06",
+          "type": "winged_light",
+          "subArea": "Cave of Prophecies",
+          "name": "Isle WL 6",
+          "coords": [
+            475,
+            2730
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Winged Light can be collected upon completing Trial of Water. The Child of Light stands on top of the glowing mountain at the end of the Trial.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_07",
+          "type": "winged_light",
+          "subArea": "Cave of Prophecies",
+          "name": "Isle WL 7",
+          "coords": [
+            635,
+            2210
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Winged Light can be collected upon completing Trial of Earth. Complete the maze-like puzzle and get to the shining tower in middle at the end of the Trial where The Child of Light stands in.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_08",
+          "type": "winged_light",
+          "subArea": "Cave of Prophecies",
+          "name": "Isle WL 8",
+          "coords": [
+            1925,
+            2000
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Winged Light can be collected upon completing Trial of Air. Climb the towering islands to reach the main island at the top, where the Child of Light stands.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_wl_09",
+          "type": "winged_light",
+          "subArea": "Cave of Prophecies",
+          "name": "Isle WL 9",
+          "coords": [
+            2155,
+            2720
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Winged Light can be collected upon completing Trial of Fire. The Child of Light stands behind the final checkpoint, past all the Dark Shadows.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Isle_of_Dawn"
+        },
+        {
+          "id": "isle_sp_pointing_candlemaker",
+          "type": "regular_spirit",
+          "subArea": "Dawn Circle",
+          "name": "Pointing Candlemaker",
+          "coords": [
+            820,
+            1175
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Pointing Candlemaker can be found by the Dawn Circle, just outside the caves to the left of the large ramp with the Spirit Gate at its base. They are the first Regular Spirit for nearly all players, because it is practically required as part of completing the initial tutorial. This Spirit is a standard memory quest with 4 memory fragments and an unlimited overall time limit.",
+          "emote": "Pointing Candlemaker",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Pointing_Candlemaker"
+        },
+        {
+          "id": "isle_sp_ushering_stargazer",
+          "type": "regular_spirit",
+          "subArea": "Sand Dunes",
+          "name": "Ushering Stargazer",
+          "coords": [
+            1185,
+            1175
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Ushering Stargazer can be found by the Dawn Circle, behind a stone pillar between the Passage Rock and the large ramp with a Child of Light leading to the Temple of the Isle. This Spirit is a standard memory quest with 6 memory fragments and an unlimited overall time limit. As their memory unfolds, the Ushering Stargazer is seen traveling across the land together with another Spirit.",
+          "emote": "Ushering Stargazer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Ushering_Stargazer"
+        },
+        {
+          "id": "isle_sp_troupe_greeter",
+          "type": "seasonal_spirit",
+          "subArea": "Isle of Dawn",
+          "name": "Troupe Greeter",
+          "coords": [
+            1365,
+            1345
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Troupe Greeter can be found in the middle of Isle of Dawn, to the right of the stone ramp farthest away from the Temple. This Spirit has a standard memory with 5 memory fragments and a 10-minute overall time limit. As their memory unfolds, the Troupe Greeter can be seen traveling across the sand dunes of the Isle, steadily heading towards the Temple.",
+          "emote": "Troupe Greeter",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Troupe_Greeter",
+          "season": "Rhythm"
+        },
+        {
+          "id": "isle_sp_sassy_drifter",
+          "type": "seasonal_spirit",
+          "subArea": "Isle of Dawn",
+          "name": "Sassy Drifter",
+          "coords": [
+            1560,
+            1410
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Sassy Drifter can be found at the far right of Isle of Dawn, amongst the hills where the clouds touch the sand. This Spirit has a carry spirit memory with 5 memory fragments and a 4-minute overall time limit. As their memory unfolds, the Sassy Drifter can be seen walking towards the clouds and then sits down to enjoy the scenery.",
+          "emote": "Sassy Drifter",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Sassy_Drifter",
+          "season": "Gratitude"
+        },
+        {
+          "id": "isle_sp_piggyback_lightseeker",
+          "type": "seasonal_spirit",
+          "subArea": "Isle of Dawn",
+          "name": "Piggyback Lightseeker",
+          "coords": [
+            370,
+            1365
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Piggyback Lightseeker can be found in a semi-hidden cave on the left side of Isle of Dawn. In the side of a large dune facing the shore, a tunnel with a Constellation Gate can be found, requiring players to have relived the memory of three Hidden Forest Spirits to enter. This Spirit has a carry spirit memory with 6 memory fragments and a 6-minute overall time limit.",
+          "emote": "Piggyback Lightseeker",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Piggyback_Lightseeker",
+          "season": "Lightseekers"
+        },
+        {
+          "id": "isle_sp_migrating_bellmaker",
+          "type": "seasonal_spirit",
+          "subArea": "Isle of Dawn",
+          "name": "Migrating Bellmaker",
+          "coords": [
+            575,
+            1435
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Migrating Bellmaker is a Seasonal Spirit from the Season of Migration who offers the Migrating Bellmaker. The Migrating Bellmaker is initially found in Isle of Dawn, at the Migration Camp after the large hill at the start of the Realm. Upon completing Seasonal Quests from the Season of Migration, they are found wherever the last completed Quest ended, alongside the Migration Guide. This Spirit has no memory that can be relived; their Call is collected automatically when teleporting to the Migration Camp.",
+          "emote": "Migrating Bellmaker",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Migrating_Bellmaker",
+          "season": "Migration"
+        },
+        {
+          "id": "isle_sp_oddball_outcast",
+          "type": "seasonal_spirit",
+          "subArea": "Passage Stone",
+          "name": "Oddball Outcast",
+          "coords": [
+            1710,
+            1085
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Oddball Outcast can be found in the Isle of Dawn, on the far right side of the Passage Stone, past the small cavern where Isle WL 4 is located, near the cloud wall. (Note: Meditate next to the Passage Stone campfire and turn Isle of Dawn to nightfall in order to see this Spirit.) This Spirit has a standard memory with 6 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Oddball Outcast can be seen playing alone with a small ball, tossing it between their feet like a hacky sack.",
+          "emote": "Oddball Outcast",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Oddball_Outcast",
+          "season": "Passage"
+        },
+        {
+          "id": "isle_sp_tumbling_troublemaker",
+          "type": "seasonal_spirit",
+          "subArea": "Passage Stone",
+          "name": "Tumbling Troublemaker",
+          "coords": [
+            1630,
+            1170
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Tumbling Troublemaker can be found in the Isle of Dawn, on the far right side of the Passage Stone, past the small cavern where Isle WL 4 is located. (Note: Meditate next to the Passage Stone campfire and turn Isle of Dawn to nightfall in order to see this Spirit.) This Spirit has a standard memory with 6 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Tumbling Troublemaker can be seen dancing while two other young Spirits are busy collecting stones in a basket.",
+          "emote": "Tumbling Troublemaker",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Tumbling_Troublemaker",
+          "season": "Passage"
+        },
+        {
+          "id": "isle_sp_melancholy_mope",
+          "type": "seasonal_spirit",
+          "subArea": "Passage Stone",
+          "name": "Melancholy Mope",
+          "coords": [
+            1135,
+            1315
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Melancholy Mope can be found in the Isle of Dawn, hidden behind a tall stone between the Passage Stone and the main ramp. (Note: Meditate next to the Passage Stone campfire and turn Isle of Dawn to nightfall in order to see this Spirit.) This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Melancholy Mope can be seen sitting in a field, gazing longingly at the blossoming flowers.",
+          "emote": "Melancholy Mope",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Melancholy_Mope",
+          "season": "Passage"
+        },
+        {
+          "id": "isle_sp_overactive_overachiever",
+          "type": "seasonal_spirit",
+          "subArea": "Passage Stone",
+          "name": "Overactive Overachiever",
+          "coords": [
+            610,
+            1275
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Overactive Overachiever can be found in the Isle of Dawn, between the entrance of a semi-hidden cave on the left side of the area, and a pillar near another cave. (Note: Meditate next to the Passage Stone campfire and turn Isle of Dawn to nightfall in order to see this Spirit.) This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. As their memory unfolds, two young Spirits can be seen racing each other up a hill, with the Overactive Overachiever watching from a distance.",
+          "emote": "Overactive Overachiever",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Overactive_Overachiever",
+          "season": "Passage"
+        },
+        {
+          "id": "isle_sp_prophet_of_water",
+          "type": "seasonal_spirit",
+          "subArea": "Cave of Prophecies",
+          "name": "Prophet of Water",
+          "coords": [
+            945,
+            2970
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Prophet of Water can be found in the Cave of Prophecies, near the entrance to the Trial of Water. This Spirit has a standard memory with 8 memory fragments and a 5-minute overall time limit. As their memory unfolds, the Prophet of Water can be seen educating a pair of younger Spirits about the history of the Cave.",
+          "emote": "Prophet of Water",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Prophet_of_Water",
+          "season": "Prophecy"
+        },
+        {
+          "id": "isle_sp_prophet_of_earth",
+          "type": "seasonal_spirit",
+          "subArea": "Cave of Prophecies",
+          "name": "Prophet of Earth",
+          "coords": [
+            1095,
+            2740
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Prophet of Earth can be found in the Cave of Prophecies, near the entrance to the Trial of Earth. This Spirit has a standard memory with 8 memory fragments and a 5-minute overall time limit. As their memory unfolds, the Prophet of Earth can be seen educating a younger pair of Spirits about the history of the Cave.",
+          "emote": "Prophet of Earth",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Prophet_of_Earth",
+          "season": "Prophecy"
+        },
+        {
+          "id": "isle_sp_prophet_of_air",
+          "type": "seasonal_spirit",
+          "subArea": "Cave of Prophecies",
+          "name": "Prophet of Air",
+          "coords": [
+            1380,
+            2740
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Prophet of Air can be found in the Cave of Prophecies, near the entrance to the Trial of Air. This Spirit has a standard memory with 8 memory fragments and a 5-minute overall time limit. As their memory unfolds, the Prophet of Air can be seen educating a younger pair of Spirits about the history of the Cave.",
+          "emote": "Prophet of Air",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Prophet_of_Air",
+          "season": "Prophecy"
+        },
+        {
+          "id": "isle_sp_prophet_of_fire",
+          "type": "seasonal_spirit",
+          "subArea": "Cave of Prophecies",
+          "name": "Prophet of Fire",
+          "coords": [
+            1545,
+            2805
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Prophet of Fire can be found in the Cave of Prophecies, near the entrance to the Trial of Fire. This Spirit has a standard memory with 8 memory fragments and a 5-minute overall time limit. As their memory unfolds, the Prophet of Fire can be seen educating a pair of younger Spirits about the history of the Cave.",
+          "emote": "Prophet of Fire",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Prophet_of_Fire",
+          "season": "Prophecy"
+        },
+        {
+          "id": "isle_sp_rejecting_voyager",
+          "type": "regular_spirit",
+          "subArea": "Temple of the Isle",
+          "name": "Rejecting Voyager",
+          "coords": [
+            970,
+            710
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Rejecting Voyager can be found in front of a cave, left of the Temple of the Isle's entrance. This Spirit is a standard memory quest with 3 memory fragments and an unlimited overall time limit. As their memory unfolds, the Rejecting Voyager is seen guiding another Spirit carrying a pickaxe further down the tunnel.",
+          "emote": "Rejecting Voyager",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Rejecting_Voyager"
+        },
+        {
+          "id": "isle_sp_boogie_kid",
+          "type": "seasonal_spirit",
+          "subArea": "Dawn Overlook",
+          "name": "Boogie Kid",
+          "coords": [
+            1745,
+            920
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Boogie Kid is found in the Dawn Overlook, located to the right of the Dawn Temple. This Spirit has a standard memory with 4 memory fragments and a 15-minute overall time limit. Players use the set of two switches to open the grate.",
+          "emote": "Boogie Kid",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Boogie_Kid",
+          "season": "Belonging"
+        }
+      ]
+    }
+  ]
+}

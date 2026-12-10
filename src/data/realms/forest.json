@@ -1,0 +1,749 @@
+{
+  "id": "forest",
+  "name": "Hidden Forest",
+  "order": 3,
+  "defaultMapId": "forest_main",
+  "maps": [
+    {
+      "id": "forest_main",
+      "label": "Hidden Forest",
+      "imagePath": "/maps/forest_main.webp",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "pins": [
+        {
+          "id": "forest_wl_01",
+          "type": "winged_light",
+          "subArea": "Forest Courtyard",
+          "name": "Forest WL 1",
+          "coords": [
+            570,
+            2820
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light can be caught seeing when flying down into the Forest from the Forest Rest. It is on a platform in the trees on the right, above the stone gate (utilize the clouds to recharge cape energy, need some practice to land).",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_02",
+          "type": "winged_light",
+          "subArea": "Forest Courtyard",
+          "name": "Forest WL 2",
+          "coords": [
+            515,
+            1605
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light is standing in front of the gate to the Forest Brook at the end of Forest Courtyard.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_03",
+          "type": "winged_light",
+          "subArea": "Forest Brook",
+          "name": "Forest WL 3",
+          "coords": [
+            635,
+            1085
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go to the first gazebo ahead. The tree to the right of it has glowing Light Blooms growing on it. Use them as a ladder to reach a treehouse platform with a Child of Light in it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_04",
+          "type": "winged_light",
+          "subArea": "Forest Brook",
+          "name": "Forest WL 4",
+          "coords": [
+            320,
+            1075
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "From the Forest WL 3 location, look to the left; the Child of Light will be visibly standing on a platform on a tree. fly towards it or use the Light Blooms on the tree nearby to reach it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_05",
+          "type": "winged_light",
+          "subArea": "Forest Brook",
+          "name": "Forest WL 5",
+          "coords": [
+            980,
+            1075
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "From the first gazebo, to the left, go to the next gazebo behind the hill of The Treehouse door, where Blushing Prospector can be found. There's a cave nearby on the wall in the hillside blocked by a Darkness Plant at front, pointed by the ramp (Sightly longer than other with no path on it). Clear the Darkness to find the Child of Light.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_06",
+          "type": "winged_light",
+          "subArea": "Forest Brook",
+          "name": "Forest WL 6",
+          "coords": [
+            500,
+            515
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Follow the course of the river to the end of Forest Brook, The Child of Light standing right before the exit to the next area.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_07",
+          "type": "winged_light",
+          "subArea": "Boneyard",
+          "name": "Forest WL 7",
+          "coords": [
+            1295,
+            1005
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Fly on top of the first big pipe at the beginning of the area. From the middle of the pipe on the right a hollow tree can be found with the Child of Light inside it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_08",
+          "type": "winged_light",
+          "subArea": "Boneyard",
+          "name": "Forest WL 8",
+          "coords": [
+            1445,
+            1025
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go to the stump on the left, other way of the first big pipe. A tall tower with two floors can be seen far away. At least 4 Ancestor Spirits from the Forest need to be found to enter, but this Child of Light can also be collected from outside the Spirit Gate.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_09",
+          "type": "winged_light",
+          "subArea": "Boneyard",
+          "name": "Forest WL 9",
+          "coords": [
+            1755,
+            650
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Continue the main course. At the stilted temples with golden spires standing in the water, light the buttons in each of these to raise the bridge or fly to the last one that will have The Child of Light in it.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_10",
+          "type": "winged_light",
+          "subArea": "Elevated Clearing",
+          "name": "Forest WL 10",
+          "coords": [
+            1995,
+            1275
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Go through the first gazebo, cross the lake and the Child of Light is on the platform on the left.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_11",
+          "type": "winged_light",
+          "subArea": "Elevated Clearing",
+          "name": "Forest WL 11",
+          "coords": [
+            2165,
+            1410
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The hollow tree on the right of the lake has a platform around it. Fly up, cross the rope bridge and find a Child of Light at the end of the platform.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_12",
+          "type": "winged_light",
+          "subArea": "Blue Bird Theater",
+          "name": "Forest WL 12",
+          "coords": [
+            2055,
+            1180
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "Found between the Map Shrine and Return Shrine across from the stage; turn around after entering the area.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_13",
+          "type": "winged_light",
+          "subArea": "Forest Cavern",
+          "name": "Forest WL 13",
+          "coords": [
+            1760,
+            2735
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "From the entrance, this is the second cave to the left, after the cave where Forest WL 14 is found. The first Child of Light is located high up in this cave above plenty butterfly jars. As with the entrance to the Forest Cavern, this Child of Light can be accessed after burning the lid on the large butterfly jar hidden behind a Darkness Plant at the back of the cave, then release a Deep Call to receive a lift from the released Butterflies; the Child of Light is not reachable otherwise.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_14",
+          "type": "winged_light",
+          "subArea": "Forest Cavern",
+          "name": "Forest WL 14",
+          "coords": [
+            2135,
+            3155
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Child of Light is located in a gated area to the bottom right of the entrance.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_15",
+          "type": "winged_light",
+          "subArea": "Forest Cavern",
+          "name": "Forest WL 15",
+          "coords": [
+            1595,
+            2975
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "To the left of the entrance, the exit to the Wind Paths is located - recognized by the birds streaming from this area down into the Forest Cavern. At the very top there is a gated structure, which so far leads nowhere. There is a Child of Light standing on a pillar in front of it. For new players and those low on flight energy it can be quite hard to reach, though it may help to start from a glowing Light Bloom across from the opening. Additionally, the birds streaming down will recharge the cape's energy.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_16",
+          "type": "winged_light",
+          "subArea": "Forest Cavern",
+          "name": "Forest WL 16",
+          "coords": [
+            1825,
+            2705
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Child of Light stands by the Forest Cavern exit, which is accessible at the top of the large hollow structure. Utilize the streams of Birds to recharge the cape's energy in order to fly up the structure.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_17",
+          "type": "winged_light",
+          "subArea": "Sacred Pond",
+          "name": "Forest WL 17",
+          "coords": [
+            1625,
+            415
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "After watching the cutscene in the Temple, the gates will open and lead to the Sacred Pond, a dry and sunny area of the forest ending with a pond. On the left of the gates exit, the Child of Light will be seen standing on top of a tree stump.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_18",
+          "type": "winged_light",
+          "subArea": "The Treehouse",
+          "name": "Forest WL 18",
+          "coords": [
+            1325,
+            1895
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Child of Light is found in the basement of the Assembly Treehouse. It can be accessed from within the Assembly Treehouse's main floor through a dark tunnel to the right of the staircase.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_19",
+          "type": "winged_light",
+          "subArea": "The Treehouse",
+          "name": "Forest WL 19",
+          "coords": [
+            1240,
+            1720
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "When entering the Assembly Treehouse area, go to the right and look up. The Child of Light will be high up in a hole in the trunk of a tree.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_20",
+          "type": "winged_light",
+          "subArea": "The Wind Paths",
+          "name": "Forest WL 20",
+          "coords": [
+            1595,
+            2005
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "This Child of Light is located in a tunnel just to the left of the Flight Guide in The Wind Paths. Strong winds prevent players from getting near and in order to capture it, players must enter the entrance tunnel on the farthest right, located under the main island. the tunnel will pull the player in upon successful entry.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_wl_21",
+          "type": "winged_light",
+          "subArea": "The Wind Paths",
+          "name": "Forest WL 21",
+          "coords": [
+            1855,
+            2060
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "On the back side of the main island, on a ledge near the very top, under the gate.",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Children_of_Light#Hidden_Forest"
+        },
+        {
+          "id": "forest_sp_lively_navigator",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Lively Navigator",
+          "coords": [
+            1965,
+            2195
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Lively Navigator can be found in the Wind Paths, on the higher of two of floating islands to the left of the largest main island when coming from the area's main entrance. This Spirit has a standard memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Lively Navigator can be seen boarding a flying boat pulled by a single Manta.",
+          "emote": "Lively Navigator",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Lively_Navigator",
+          "season": "Flight"
+        },
+        {
+          "id": "forest_sp_light_whisperer",
+          "type": "seasonal_spirit",
+          "subArea": "The Wind Paths",
+          "name": "Light Whisperer",
+          "coords": [
+            1680,
+            2320
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Light Whisperer can be found in the Wind Paths, on the bottom left side of the main island when facing it from the area's main entrance, next to a pond, with a waterfall above. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Light Whisperer can be seen strolling around the pond as they spot an injured baby Manta.",
+          "emote": "Light Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Light_Whisperer",
+          "season": "Flight"
+        },
+        {
+          "id": "forest_sp_tinkering_chimesmith",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Tinkering Chimesmith",
+          "coords": [
+            1810,
+            2245
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Tinkering Chimesmith can be found in the Wind Paths, on a set of stone steps on the main island, next to the Flight Guide. When entering from the area's main entrance, let yourself be guided by the wind and fly straight until you arrive at the main island. Your landing point should be at or near the bottom of a set of stone steps near the Flight Guide, at the top of which the Tinkering Chimesmith can be found.",
+          "emote": "Tinkering Chimesmith",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Tinkering_Chimesmith",
+          "season": "Flight"
+        },
+        {
+          "id": "forest_sp_talented_builder",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Talented Builder",
+          "coords": [
+            2045,
+            2265
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Talented Builder can be found in the Wind Paths, on the lower of a pair of floating islands to the right of the main island when coming from the area's main entrance. They are located next to the bottom of a set of stairs on their island. This Spirit has a standard memory with 9 memory fragments and a 15-minute overall time limit.",
+          "emote": "Talented Builder",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Talented_Builder",
+          "season": "Flight"
+        },
+        {
+          "id": "forest_sp_migrating_bird_whisperer",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Migrating Bird Whisperer",
+          "coords": [
+            1930,
+            2120
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Migrating Bird Whisperer can be found in the Wind Paths, at the top of a floating island, left of the main island. This Spirit has a standard memory with 7 memory fragments and a 12-minute overall time limit. As their memory unfolds, the Migrating Bird Whisperer can be seen sitting in the grass alongside the Light Whisperer, watching Birds fly by.",
+          "emote": "Migrating Bird Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Migrating_Bird_Whisperer",
+          "season": "Migration"
+        },
+        {
+          "id": "forest_sp_migrating_butterfly_charmer",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Migrating Butterfly Charmer",
+          "coords": [
+            1845,
+            2310
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Migrating Butterfly Charmer can be found in the Wind Paths, on the main island, right of the Flight Guide, on a ledge near a flying-boat dock. This Spirit has a standard memory with 8 memory fragments and a 13-minute overall time limit. As their memory unfolds, the Migrating Butterfly Charmer can be seen in the middle of a solo picnic, as a Butterfly flies onto their arm, startling the Spirit.",
+          "emote": "Migrating Butterfly Charmer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Migrating_Butterfly_Charmer",
+          "season": "Migration"
+        },
+        {
+          "id": "forest_sp_migrating_jelly_whisperer",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Migrating Jelly Whisperer",
+          "coords": [
+            1720,
+            2255
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Migrating Jelly Whisperer can be found in the Wind Paths, on the main island, to the left of the Flight Guide, behind an opening in the ground. This Spirit has a standard memory with 9 memory fragments and a 12-minute overall time limit. As their memory unfolds, the Migrating Jelly Whisperer can be seen sneaking up on some Jellyfish.",
+          "emote": "Migrating Jelly Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Migrating_Jelly_Whisperer",
+          "season": "Migration"
+        },
+        {
+          "id": "forest_sp_migrating_manta_whisperer",
+          "type": "seasonal_spirit",
+          "subArea": "Wind Paths",
+          "name": "Migrating Manta Whisperer",
+          "coords": [
+            1815,
+            2165
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Migrating Manta Whisperer can be found in the Wind Paths, on top of a high mountain at the right and back of the area, near the Talented Builder, by a gate above the chime workshop. This Spirit has a standard memory with 8 memory fragments and a 15-minute overall time limit. As their memory unfolds, the Migrating Manta Whisperer can be seen conducting a Manta race, with the Backflipping Champion and Proud Victor as contestants, each kneeling on one of the Light Creatures.",
+          "emote": "Migrating Manta Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Migrating_Manta_Whisperer",
+          "season": "Migration"
+        },
+        {
+          "id": "forest_sp_shivering_trailblazer",
+          "type": "regular_spirit",
+          "subArea": "Forest Courtyard",
+          "name": "Shivering Trailblazer",
+          "coords": [
+            370,
+            2115
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Shivering Trailblazer can be found within the first gated courtyard in Forest Courtyard where players first encounter rain, in the back left corner. This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit. It is also the first memory introduced where the Spirit can be damaged (in this case, by the rain).",
+          "emote": "Shivering Trailblazer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Shivering_Trailblazer"
+        },
+        {
+          "id": "forest_sp_baffled_botanist",
+          "type": "seasonal_spirit",
+          "subArea": "Forest Courtyard",
+          "name": "Baffled Botanist",
+          "coords": [
+            275,
+            1730
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Baffled Botanist can be found in the Hidden Forest, in the third area of the Forest Courtyard, behind the first treehouse on the player's left-handed side upon entering. This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. The second and fifth memory fragments are exposed to the polluted rain, so players should hurry with reliving them.",
+          "emote": "Baffled Botanist",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Baffled_Botanist",
+          "season": "Assembly"
+        },
+        {
+          "id": "forest_sp_scolding_student",
+          "type": "seasonal_spirit",
+          "subArea": "Forest Courtyard",
+          "name": "Scolding Student",
+          "coords": [
+            445,
+            1600
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Scolding Student can be found in the third area of the Forest Courtyard in Hidden Forest, to the left of the exit gate, below the first treehouse steps. This Spirit has a standard memory with 5 memory fragments and a 15-minute overall time limit. Players should be wary of the rain; it is advised to bring a friend to recharge or an umbrella if you have one.",
+          "emote": "Scolding Student",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Scolding_Student",
+          "season": "Assembly"
+        },
+        {
+          "id": "forest_sp_blushing_prospector",
+          "type": "regular_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Blushing Prospector",
+          "coords": [
+            560,
+            1140
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Blushing Prospector can be found beneath a pavilion in Forest's Brook, along the left-hand wall near the entrance from Forest Courtyard. This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit. The final memory fragment is the only one not sheltered from the rain.",
+          "emote": "Blushing Prospector",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Blushing_Prospector"
+        },
+        {
+          "id": "forest_sp_hide_n_seek_pioneer",
+          "type": "regular_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Hide'n'Seek Pioneer",
+          "coords": [
+            880,
+            1005
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Hide'n'Seek Pioneer can be found in Forest's Brook in a cave hidden by Darkness Plants, on the right-hand side of the brook before the bridge. This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit. All of the memory fragments are sheltered from the rain.",
+          "emote": "Hide'n'Seek Pioneer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Hide%27n%27Seek_Pioneer"
+        },
+        {
+          "id": "forest_sp_pouty_porter",
+          "type": "regular_spirit",
+          "subArea": "Forest Brook",
+          "name": "Pouty Porter",
+          "coords": [
+            815,
+            650
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Pouty Porter can be found at the far end of the Forest Brook, in the entrance of a tunnel to the left of the bridge. This Spirit is a standard memory quest with 4 memory fragments and an unlimited overall time limit. All of the memory fragments are sheltered from the rain.",
+          "emote": "Pouty Porter",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Pouty_Porter"
+        },
+        {
+          "id": "forest_sp_provoking_performer",
+          "type": "seasonal_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Provoking Performer",
+          "coords": [
+            605,
+            865
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Provoking Performer can be found to the left of the Forest's Brook, in a tunnel entrance on ground level, semi-hidden between trees. This Spirit has a carry spirit memory with 5 memory fragments and an unlimited overall time limit. As their memory unfolds, the Provoking Performer can be seen dancing their way through the tunnel, striking a final pose at the end.",
+          "emote": "Provoking Performer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Provoking_Performer",
+          "season": "Gratitude"
+        },
+        {
+          "id": "forest_sp_laidback_pioneer",
+          "type": "seasonal_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Laidback Pioneer",
+          "coords": [
+            870,
+            775
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Laidback Pioneer can be found on the right side of Forest's Brook, inside a hollow tree downhill from the bonfire. This Spirit has a carry spirit memory with 4 memory fragments and a 10-minute overall time limit. In order to successfully carry the light to each fragment through the polluted rain, players can use trees as cover, letting the light recharge in safety before advancing further.",
+          "emote": "Laidback Pioneer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Laidback_Pioneer",
+          "season": "Lightseekers"
+        },
+        {
+          "id": "forest_sp_scaredy_cadet",
+          "type": "seasonal_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Scaredy Cadet",
+          "coords": [
+            670,
+            620
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Scaredy Cadet can be found to the right side of Forest's Brook, just past the pavilion with the Message Shrine. This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. Note that some fragments are exposed to the polluted rain, so be quick to collect them.",
+          "emote": "Scaredy Cadet",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Scaredy_Cadet",
+          "season": "Assembly"
+        },
+        {
+          "id": "forest_sp_marching_adventurer",
+          "type": "seasonal_spirit",
+          "subArea": "Forest's Brook",
+          "name": "Marching Adventurer",
+          "coords": [
+            610,
+            725
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Marching Adventurer can be found in Forest's Brook, atop a hill and directly across from the gazebo where the Blushing Prospector can be found. This Spirit has a standard memory with 7 memory fragments and a 15-minute overall time limit. Note that some fragments are exposed to the polluted rain, so be quick to collect them.",
+          "emote": "Marching Adventurer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Marching_Adventurer",
+          "season": "Assembly"
+        },
+        {
+          "id": "forest_sp_hairtousle_teen",
+          "type": "seasonal_spirit",
+          "subArea": "Underground Caverns",
+          "name": "Hairtousle Teen",
+          "coords": [
+            1640,
+            2935
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Hairtousle Teen is found in the Forest Cavern in Hidden Forest, at the entrance from the Elevated Clearing, near the butterfly jars. This Spirit has a standard memory with 6 memory fragments and a 20-minute overall time limit. At the beginning of the memory, players can burn the wax over the jars containing butterflies and perform a Deep Call, which will make the butterflies gather around the player's avatar and lift them up the cliff to a few Light Blooms, which can be used to ascend further.",
+          "emote": "Hairtousle Teen",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Hairtousle_Teen",
+          "season": "Belonging"
+        },
+        {
+          "id": "forest_sp_divining_wise_grandparent",
+          "type": "seasonal_spirit",
+          "subArea": "Blue Bird Theater",
+          "name": "Divining Wise Grandparent",
+          "coords": [
+            2090,
+            1180
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Divining Wise Grandparent is a Seasonal Spirit from the Season of the Blue Bird. The Divining Wise Grandparent is found at the Blue Bird Theater in the Elevated Clearing from Hidden Forest.",
+          "emote": "Divining Wise Grandparent",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Divining_Wise_Grandparent",
+          "season": "the Blue Bird"
+        },
+        {
+          "id": "forest_sp_costumed_confetti_cousin",
+          "type": "seasonal_spirit",
+          "subArea": "Blue Bird Theater",
+          "name": "Costumed Confetti Cousin",
+          "coords": [
+            2125,
+            1180
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Costumed Confetti Cousin is a Seasonal Spirit from the Season of the Blue Bird. The Costumed Confetti Cousin is found at the Blue Bird Theater in the Elevated Clearing from Hidden Forest.",
+          "emote": "Costumed Confetti Cousin",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Costumed_Confetti_Cousin",
+          "season": "the Blue Bird"
+        },
+        {
+          "id": "forest_sp_royal_hairtousle_teen",
+          "type": "seasonal_spirit",
+          "subArea": "Blue Bird Theater",
+          "name": "Royal Hairtousle Teen",
+          "coords": [
+            2055,
+            1215
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Royal Hairtousle Teen is a Seasonal Spirit from the Season of the Blue Bird who offers the Royal Hairtousle Teen Expression. The Royal Hairtousle Teen is found at the Blue Bird Theater in the Elevated Clearing from Hidden Forest.",
+          "emote": "Royal Hairtousle Teen",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Royal_Hairtousle_Teen",
+          "season": "the Blue Bird"
+        },
+        {
+          "id": "forest_sp_nostalgic_sparkler_parent",
+          "type": "seasonal_spirit",
+          "subArea": "Blue Bird Theater",
+          "name": "Nostalgic Sparkler Parent",
+          "coords": [
+            2090,
+            1215
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Nostalgic Sparkler Parent is a Seasonal Spirit from the Season of the Blue Bird. The Nostalgic Sparkler Parent is found at the Blue Bird Theater in the Elevated Clearing from Hidden Forest.",
+          "emote": "Nostalgic Sparkler Parent",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Nostalgic_Sparkler_Parent",
+          "season": "the Blue Bird"
+        },
+        {
+          "id": "forest_sp_woodcutting_pleaful_parent",
+          "type": "seasonal_spirit",
+          "subArea": "Blue Bird Theater",
+          "name": "Woodcutting Pleaful Parent",
+          "coords": [
+            2125,
+            1215
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Woodcutting Pleaful Parent is a Seasonal Spirit from the Season of the Blue Bird. The Woodcutting Pleaful Parent is found at the Blue Bird Theater in the Elevated Clearing from Hidden Forest.",
+          "emote": "Woodcutting Pleaful Parent",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Woodcutting_Pleaful_Parent",
+          "season": "the Blue Bird"
+        },
+        {
+          "id": "forest_sp_dismayed_hunter",
+          "type": "regular_spirit",
+          "subArea": "Boneyard",
+          "name": "Dismayed Hunter",
+          "coords": [
+            1865,
+            1590
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Dismayed Hunter can be found in Boneyard, under a ledge to the right after entering the area from Forest's Brook. (Early Beta testers know this area as \"Tree Tunnels\".) This Spirit is a standard memory quest with 4 memory fragments and an unlimited overall time limit. All of the memory fragments are sheltered from the rain.",
+          "emote": "Dismayed Hunter",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Dismayed_Hunter"
+        },
+        {
+          "id": "forest_sp_apologetic_lumberjack",
+          "type": "regular_spirit",
+          "subArea": "Tree Tunnels",
+          "name": "Apologetic Lumberjack",
+          "coords": [
+            1610,
+            1595
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Apologetic Lumberjack can be found in Boneyard next to a large tree stump to the left after entering the area from Forest's Brook. (Early Beta testers know this area as \"Tree Tunnels.\") This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit. All of the memory fragments are sheltered from the rain.",
+          "emote": "Apologetic Lumberjack",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Apologetic_Lumberjack"
+        },
+        {
+          "id": "forest_sp_whale_whisperer",
+          "type": "regular_spirit",
+          "subArea": "Forest Boneyard",
+          "name": "Whale Whisperer",
+          "coords": [
+            1520,
+            895
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Whale Whisperer can be found in the Boneyard, at the large Whale skeleton found to the left of the broken bridges, by the ruins of a building. This Spirit does not have a conventional memory quest; there is no kneeling figure that needs to be lit up. Instead, the Spirit is triggered once all the Darkness Plants covering the skeletal remains have been burned away.",
+          "emote": "Whale Whisperer",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Whale_Whisperer"
+        },
+        {
+          "id": "forest_sp_tearful_light_miner",
+          "type": "regular_spirit",
+          "subArea": "Boneyard",
+          "name": "Tearful Light Miner",
+          "coords": [
+            1945,
+            760
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Tearful Light Miner can be found in a cave near the end of Boneyard, to the right of the broken bridges leading to the Temple. There are four openings in the roof of the cave, in addition to the two ground-level entrances that are blocked by Darkness Plants. This Spirit is a standard memory quest with 5 memory fragments and an unlimited overall time limit.",
+          "emote": "Tearful Light Miner",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Tearful_Light_Miner"
+        },
+        {
+          "id": "forest_sp_admiring_actor",
+          "type": "seasonal_spirit",
+          "subArea": "Boneyard",
+          "name": "Admiring Actor",
+          "coords": [
+            1780,
+            855
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Admiring Actor can be found in the Boneyard in Hidden Forest, under the first bridge gazebo with an occasional Dark Plant under it. This Spirit has a carry spirit memory with 3 memory fragments and a 6-minute overall time limit. As their memory unfolds, the Admiring Actor can be seen wading through the flooded ground of the Boneyard, seeming to scan the surroundings as they look for something.",
+          "emote": "Admiring Actor",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Admiring_Actor",
+          "season": "Rhythm"
+        },
+        {
+          "id": "forest_sp_chuckling_scout",
+          "type": "seasonal_spirit",
+          "subArea": "Boneyard",
+          "name": "Chuckling Scout",
+          "coords": [
+            2110,
+            1340
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Chuckling Scout can be found in the Boneyard, positioned around the perimeter of a small treehouse on the player's immediate right if entering from the Forest's Brook. The Daydream Forester is also located on the outside of this treehouse; the Chuckling Scout and the Daydream Forester can be found on opposite sides of the structure. This Spirit has a standard memory with 6 memory fragments and a 15-minute overall time limit.",
+          "emote": "Chuckling Scout",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Chuckling_Scout",
+          "season": "Assembly"
+        },
+        {
+          "id": "forest_sp_daydream_forester",
+          "type": "seasonal_spirit",
+          "subArea": "Boneyard",
+          "name": "Daydream Forester",
+          "coords": [
+            2190,
+            1475
+          ],
+          "coordStatus": "vision_draft",
+          "hint": "The Daydream Forester can be found in the Boneyard, positioned around the perimeter of a small treehouse on the player's immediate right if entering from the Forest's Brook. This Spirit has a standard memory with 6 memory fragments and a 15-minute overall time limit. Note that most of the memory fragments are exposed to polluted rain, so be sure to collect them quickly.",
+          "emote": "Daydream Forester",
+          "wikiUrl": "https://sky-children-of-the-light.fandom.com/wiki/Daydream_Forester",
+          "season": "Assembly"
+        }
+      ]
+    }
+  ]
+}
